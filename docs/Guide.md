@@ -32,15 +32,61 @@ Removing a song from a playlist keeps the stored file. Deleting it from storage 
 
 ## Make a style
 
-A **style** sets the interface palette, backgrounds and effects. A **preset** saves a complete look, including your record and prints.
+A **style** sets the colors and backgrounds. Pulse remembers the background and effects you last used with it. A **preset** lets you recall or share the whole design, including the record, label and prints.
 
-1. Open **Settings → Appearance → Styles**. Try **Amber**, **Sakura** or **Night run**. Select a background by its thumbnail. Switch styles and return to check how Pulse remembers your choice.
-2. For a new palette, choose **New style**. Enter a name, choose four colors and optionally enable **Light interface**. Each color field accepts six hexadecimal digits.
-3. Click **Add backgrounds** and choose at least one image. Click **Save**.
-4. Open **Effects and text**. Try **Petals**, **Fireflies** or **Neon trails**. Change **Density**, **Brightness**, **Pulse** and **Speed** while a song plays. Click **Preview** to see it in context.
-5. Keep **Adaptive** for automatic effects timing, select **30 FPS** or **60 FPS** for a fixed target, or enable **Reduce motion** for a calmer view.
+### 1. Start with a palette
 
-**Try a soft pink style.** Use `FCE5EC`, `B03277`, `6A43A8` and `47235F` in order. Enable **Light interface**, choose a landscape with a quiet center and add **Petals**. The record will cover the middle of the background.
+Click the gear, choose **Appearance** and scroll past **Volume control** to **Styles**. Select a built-in style you like. Click **New style** below the style list to start with its colors. Name your version **Moon Garden** and check **Light interface**.
+
+Click a swatch to choose a color or replace the six characters on the right. Leave out the `#`. Try these values from top to bottom.
+
+| Field | Moon Garden | What to look for |
+| --- | --- | --- |
+| Color 1 | `FCE5EC` | Pale highlights and a faint tint on light panels |
+| Color 2 | `B03277` | Raspberry accents on selected controls, hearts and sliders |
+| Color 3 | `6A43A8` | Violet in the record glow, gradients and light cards |
+| Color 4 | `47235F` | Deep plum in playlist artwork and the edges of light panels |
+
+<!-- gallery -->
+
+![The Custom style window with Moon Garden, four color fields, Light interface checked and two backgrounds selected](screenshots/custom-style.png)
+
+<!-- /gallery -->
+
+**For a night drive**, leave **Light interface** off. Try `A1EEFF`, `26D8F2`, `985FFF` and `32366A` with a night skyline. A bright second color helps the selected buttons stand out against dark panels.
+
+### 2. Add a background and save
+
+1. Click **Add backgrounds**. To match the example, open the folder containing **Pulse.exe**, then **Assets → Scenes**. Hold **Ctrl** and select **sakura.jpg** and **sakura2.jpg**. Or pick one or more images of your own.
+2. Check the count beside **Backgrounds**. **Clear** empties the selection so you can choose again. You need at least one image.
+3. Click **Save**. Pulse copies the images into the active library and applies the new style. You can find it again under **My styles**.
+4. Under **Backgrounds**, click the thumbnail you want. The first cherry blossom image gives the view below. Switch to another style and back to recall your choice.
+
+<!-- gallery -->
+
+![Moon Garden applied to Vinyl with a blossom landscape, plum lettering and pink playback controls](screenshots/moon-garden.png)
+
+<!-- /gallery -->
+
+**Choosing an image.** Start with a 1920 × 1080 landscape. Keep the middle quiet so the record can cover it. Put the main subject off to one side and leave room for cropping. Pulse accepts PNG, JPEG, WebP and GIF images. Each background must fit within 24 MiB, 20 megapixels and 8192 pixels on either side. Use still images for predictable results.
+
+### 3. Choose how it moves
+
+Play a song and open **Settings → Effects and text**. Try **Petals** with Moon Garden or **Neon trails** with a city skyline. Use **Density** for the number of particles, **Brightness** for the glow, **Pulse** for how strongly effects react and **Speed** for movement. Click **Preview** to see the result.
+
+<!-- gallery -->
+
+![Style effects, motion sliders and the Preview button in settings](screenshots/effects.png)
+
+<!-- /gallery -->
+
+Leave **Adaptive** on for automatic timing. You can also choose **30 FPS** or **60 FPS** for a fixed target, or **Reduce motion** for a calmer view.
+
+### 4. Keep a version you can share
+
+Open **Appearance → Your atmosphere → Create**. Select your style under **Style & scene**. You can keep the current record or [customize it](#design-a-record). Choose **Save and return** and name your preset. If you already have a preset open, choose **Save as…** to make a separate version.
+
+Under **Appearance → Presets**, right-click the new preset and choose **Export**. Send the resulting `.pulsepreset` to a friend. It includes your custom backgrounds, so review every image in the style before sharing. [Learn how to import a preset](#share-and-import-presets).
 
 ## Design a record
 
@@ -53,6 +99,12 @@ Open **Settings → Appearance → Your atmosphere → Create**.
 5. Drag a layer by its grip to change the order. The eye hides it. With an unlocked layer selected, use **Ctrl+C**, **Ctrl+V** or **Delete**. Use the undo and redo icons to try changes.
 6. For animated prints, use **Animate**, **Run on pause** and **All GIFs**. **Freeze animation** saves a still look for the player.
 7. Click **Save and return** and give the preset a name. Editing an existing preset updates it. Use **Save as…** to keep both versions.
+
+<!-- gallery -->
+
+![The record editor with the vinyl controls on the left and print layers on the right](screenshots/record-editor.png)
+
+<!-- /gallery -->
 
 ### Artwork suggestions
 
@@ -70,6 +122,14 @@ The editor’s **Prompt** button copies an image prompt. Replace the subject wit
 **Export a look.** Go to **Settings → Appearance → Presets**, right-click the saved design and choose **Export**. A `.pulsepreset` file carries the look and its custom assets. To share the print layers separately, use **Export** in the record editor for a `.pulseprint` file.
 
 **Try someone else’s design.** If the download is a ZIP, extract it first. Use **Import** beside **Presets** or drop the `.pulsepreset` onto Pulse. Open the record editor to import a `.pulseprint`.
+
+<!-- gallery -->
+
+![The preset drawer in Vinyl with saved designs](screenshots/presets.png)
+
+<!-- /gallery -->
+
+Keep the total artwork below 128 MiB for export. If the preset is too large, use smaller images or fewer backgrounds.
 
 [Visit the preset exchange](https://github.com/Kusacka/Pulse/issues/2). Share only artwork you may distribute. Keep personal files, library folders and screenshots with private details out of your post.
 
@@ -91,6 +151,12 @@ Under **Appearance → Volume control**, choose a slider, knob, needle meter or 
 | **F11** | Enter or leave full screen |
 
 Go to **Settings → Controls** to reorder playback buttons or change their keys. Click a key and press the replacement. **Esc** cancels.
+
+<!-- gallery -->
+
+![Playback controls with reorder handles and editable shortcut keys](screenshots/controls.png)
+
+<!-- /gallery -->
 
 ## Move or reconnect a library
 
