@@ -21,7 +21,7 @@ Pulse copies imported tracks into its library. To try one file without importing
 
 ## Organize your queue
 
-- **Create a playlist.** Open **Playlists** in the header for the full page or **All playlists** in the sidebar for a compact view. Choose **New playlist**, enter a name and confirm.
+- **Create a playlist.** For the full page, choose **Playlists → New playlist** in the top bar. To stay in the sidebar, choose **All playlists → Create**. Enter a name and confirm.
 - **Add songs.** In **All songs**, choose **Select**, mark songs and use **Add to playlist**. For one track, right-click its row. Click a custom playlist title to rename it.
 - **Find a track.** Type in **Search playlist** to filter the current list. Press **Ctrl+J** or click the cover in the bottom bar to jump back to the current song.
 - **Shuffle.** The current song moves to the top. The rest of the playlist is mixed. Each playlist remembers its own sort, shuffle and repeat choices.
@@ -94,8 +94,8 @@ Open **Settings → Appearance → Your atmosphere → Create**.
 
 1. Use **Style & scene** to choose a background, then open **Record**. Pick a vinyl color or use **Vinyl color** for your own.
 2. For a gradient, select **Linear** or **Radial**. Set the two colors and drag the handles on the record. A radial gradient starts at the center by default.
-3. Choose a **Center label**, upload a square icon or change **Label color**. At 100% rotation speed a steady 120 BPM corresponds to about one turn every six seconds.
-4. Pick a design under **Prints**. Stop the preview with **Spin** if needed, then drag the print into place. Try **Follow rim** for a long design. Flip or resize it and adjust the glow.
+3. Choose a **Center label**, upload a square icon or change **Label color**. At 100% speed, a song with 120 beats per minute turns the record once every six seconds.
+4. Pick a design under **Prints**. If the record is turning, click **Stop**. Drag the print into place. Try **Follow rim** for a long design. Flip or resize it, adjust the glow and click **Spin** to see it move.
 5. Drag a layer by its grip to change the order. The eye hides it. With an unlocked layer selected, use **Ctrl+C**, **Ctrl+V** or **Delete**. Use the undo and redo icons to try changes.
 6. For animated prints, use **Animate**, **Run on pause** and **All GIFs**. **Freeze animation** saves a still look for the player.
 7. Click **Save and return** and give the preset a name. Editing an existing preset updates it. Use **Save as…** to keep both versions.
