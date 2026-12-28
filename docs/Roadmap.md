@@ -1,10 +1,10 @@
 # Pulse release notes and roadmap
 
-**Windows x64 · [v1.0 pre-release](https://github.com/Kusacka/Pulse/releases/tag/v1.0)**
+**Windows x64 · [v1.0 release](https://github.com/Kusacka/Pulse/releases/tag/v1.0)**
 
-Pulse v1.0 is a public preview. The checklist below covers the remaining work before a stable release.
+Pulse v1.0 is the first stable release. This page covers its features, known limitations and plans for future updates.
 
-## What works in the preview
+## What’s in v1.0
 
 - Play local music offline in Vinyl, Cassette or Single.
 - Keep a portable library with playlists, favorites and per-playlist playback settings.
@@ -21,19 +21,19 @@ Pulse v1.0 is a public preview. The checklist below covers the remaining work be
 | Audio formats | Playback depends on the codec inside a file. WMA needs Windows Media components. Protected WMA is unsupported. |
 | Bluetooth | Device selection and simulated changes have been tested. Reconnection and the first switch to a physical Bluetooth headset still need testing. |
 | Find a song | This feature is in preview. Results, streaming rights and download availability depend on the provider. A saved online link may stop working. |
-| Song identification | Identification sends a ten-second sample to AudD. The preview uses test access. Successful matching and service availability still need verification. |
+| Song identification | Identification sends a ten-second sample to AudD. Pulse v1.0 uses test access. Successful matching and service availability still need verification. |
 | Artwork | The style editor supports image backgrounds. Looping video backgrounds are outside the current release. Large animated layers may increase resource use. |
 | Artwork credits | The source and licensing records for some graphics and icons are incomplete. See **Legal/Assets.md** in the ZIP. |
 | Languages | English is the default. Russian is available in the header. Some characters depend on fonts installed in Windows. |
 
-## Before a stable release
+## Testing planned for future updates
 
 - [ ] Verify first launch and updates on a clean Windows x64 installation, including offline use.
 - [ ] Test moving the library to a physical external drive, disconnecting it and running out of space.
 - [ ] Check physical Bluetooth headphones, switching outputs and resuming playback.
 - [ ] Complete the artwork and licensing review.
 - [ ] Finish the service checks for search, permitted downloads and song identification.
-- [ ] Test updates from the preview on a clean installation and check that personal files stay intact.
+- [ ] Test updates from v1.0 on a clean installation and check that personal files stay intact.
 
 ## Next up
 

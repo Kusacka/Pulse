@@ -2,7 +2,7 @@
 
 **A free Windows music player that lets you design your own turntable.**
 
-[**Download Pulse v1.0 for Windows x64 (ZIP)**](https://github.com/Kusacka/Pulse/releases/download/v1.0/Pulse-v1.0-windows-x64.zip) · [Pre-release notes and SHA-256](https://github.com/Kusacka/Pulse/releases/tag/v1.0)
+[**Download Pulse v1.0 for Windows x64 (ZIP)**](https://github.com/Kusacka/Pulse/releases/download/v1.0/Pulse-v1.0-windows-x64.zip) · [Release notes and SHA-256](https://github.com/Kusacka/Pulse/releases/tag/v1.0)
 
 Extract the whole ZIP to a writable folder and open **Pulse.exe**. Pulse starts in English. You can switch to Russian in the header. Local music works offline, with no account, ads or subscription.
 
